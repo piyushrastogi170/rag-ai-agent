@@ -1,0 +1,74 @@
+.stApp {
+    background-color: #101114;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #191B21;
+    border-right: 1px solid #30323B;
+}
+
+.block-container {
+    max-width: 1000px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.stButton > button {
+    border-radius: 10px;
+    border: 1px solid #383B48;
+    min-height: 42px;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    border-color: #818CF8;
+    color: #818CF8;
+}
+
+[data-testid="stChatMessage"] {
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+[data-testid="stChatInput"] {
+    border-radius: 15px;
+}
+
+.hero {
+    text-align: center;
+    padding: 45px 10px 20px;
+}
+
+.hero-icon {
+    font-size: 48px;
+    color: #818CF8;
+}
+
+.hero h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #E9EAF0;
+}
+
+.hero p {
+    color: #9296A5;
+    font-size: 16px;
+}
+
+.status-online {
+    color: #4ADE80;
+    font-size: 13px;
+}
+
+.status-offline {
+    color: #F87171;
+    font-size: 13px;
+}
+
+.footer {
+    text-align: center;
+    color: #9296A5;
+    font-size: 12px;
+    padding: 15px;
+}
