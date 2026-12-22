@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+langgraph
+sentence-transformers
+faiss-cpu
+pypdf
+python-dotenv
+streamlit
+numpy==1.26.4
+urllib3<2
+ddgs
+requests
+beautifulsoup4
